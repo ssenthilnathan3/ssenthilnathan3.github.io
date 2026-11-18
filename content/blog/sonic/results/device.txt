@@ -1,0 +1,4 @@
+ALSA lib pcm.c:8568:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8568:(snd_pcm_recover) underrun occurred
+ALSA lib pcm.c:8568:(snd_pcm_recover) underrun occurred
+callbacks=1118 samples=1118 non_256=1112 work_overruns=0 p50_us=69.88 p99_us=472.17 max_us=697.84 backend_error_callback=false

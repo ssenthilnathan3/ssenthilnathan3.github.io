@@ -1,0 +1,2 @@
+rep,scene,sources,mode,blocks,p50_us,p99_us,max_us,work_overruns,paced_misses,cpu_budget_pct,reserved_bytes,examined_mean,examined_max,physical_mean,virtual_mean,promotions,demotions,steals,expired,dropped,mixed_samples_mean,events,late,rejected,max_boundary_jump,setup_us,block16_us,peak_block,event_cap
+0,teleport,100000,lazy,400,434.19,3547.61,7593.06,1,2,18.87,13316160,25862.7,51748,64.0,99936.0,1600,1600,0,0,0,16384.0,25,0,0,0.004381,2072.58,1622.48,373,100002

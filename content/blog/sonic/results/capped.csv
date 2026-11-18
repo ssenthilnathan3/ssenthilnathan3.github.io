@@ -1,0 +1,4 @@
+rep,scene,sources,mode,blocks,p50_us,p99_us,max_us,work_overruns,paced_misses,cpu_budget_pct,reserved_bytes,examined_mean,examined_max,physical_mean,virtual_mean,promotions,demotions,steals,expired,dropped,mixed_samples_mean,events,late,rejected,max_boundary_jump,setup_us,block16_us,peak_block,event_cap
+0,burst,100000,lazy,200,40.46,83.08,109.20,0,NA,0.85,13316160,2809.7,3490,59.0,80483.3,245,181,181,0,0,15090.6,100000,97952,0,0.002281,1.03,61.90,57,2048
+1,burst,100000,lazy,200,46.65,89.07,91.15,0,NA,0.86,13316160,2809.7,3490,59.0,80483.3,245,181,181,0,0,15090.6,100000,97952,0,0.002281,0.47,34.04,63,2048
+2,burst,100000,lazy,200,46.70,80.91,83.84,0,NA,0.87,13316160,2809.7,3490,59.0,80483.3,245,181,181,0,0,15090.6,100000,97952,0,0.002281,0.77,36.12,64,2048

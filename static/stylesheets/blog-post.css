@@ -403,6 +403,76 @@
   }
 }
 
+/* ─── Mermaid diagrams ──────────────────────────────── */
+.mermaid-figure {
+  margin: 1.75rem 0;
+  padding: .85rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  font-family: var(--font-sans);
+}
+.mermaid-viewport {
+  overflow-x: auto;
+}
+.mermaid-viewport svg, .mermaid-viewport img {
+  display: block;
+  width: 100%;
+  min-width: 28rem;
+  height: auto;
+  margin: 0 auto;
+}
+.mermaid-prerendered .mermaid-dark {
+  display: none;
+}
+html[data-theme-value="100"] .mermaid-prerendered .mermaid-light {
+  display: none;
+}
+html[data-theme-value="100"] .mermaid-prerendered .mermaid-dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme-value]) .mermaid-prerendered .mermaid-light {
+    display: none;
+  }
+  html:not([data-theme-value]) .mermaid-prerendered .mermaid-dark {
+    display: block;
+  }
+}
+.mermaid-details, .mermaid-figure figcaption {
+  color: var(--color-text-muted);
+  font-size: .875rem;
+}
+.mermaid-details summary {
+  cursor: pointer;
+}
+.mermaid-details pre {
+  margin: .6rem 0 0;
+}
+.mermaid-details code {
+  font-family: var(--font-mono);
+}
+.mermaid-figure figcaption {
+  margin-top: .5rem;
+}
+.sonic-audio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .8rem;
+  margin: 1rem 0 1.5rem;
+}
+.sonic-audio figure {
+  min-width: 0;
+}
+.sonic-audio audio {
+  display: block;
+  width: 100%;
+  margin-top: .4rem;
+}
+.post-content:has(.sonic-lab) > table {
+  display: block;
+  overflow-x: auto;
+}
 /* ─── Nomnoml diagrams ──────────────────────────────── */
 .nomnoml-canvas {
   display: block;

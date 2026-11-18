@@ -94,9 +94,13 @@ document.addEventListener('themeChanged', function() {
   </div>
   {{ end }}
 
+  {{ $content := .Content }}
   <div class="post-content mt-3">
-    {{ .Content }}
+    {{ $content }}
   </div>
+  {{ if in $content "data-mermaid" }}
+  <script type="module" src="{{ "js/mermaid.mjs" | relURL }}"></script>
+  {{ end }}
 
   <footer class="post-views" id="post-views">
     <i class="ph ph-eye"></i>

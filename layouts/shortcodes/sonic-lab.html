@@ -1,0 +1,6 @@
+{{ $lab := .Page.Resources.GetMatch "demo/component.html" }}
+{{ $styles := .Page.Resources.GetMatch "demo/style.css" }}
+{{ $script := .Page.Resources.GetMatch "demo/field.mjs" }}
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+{{ $lab.Content | safeHTML }}
+<script type="module" src="{{ $script.RelPermalink }}"></script>

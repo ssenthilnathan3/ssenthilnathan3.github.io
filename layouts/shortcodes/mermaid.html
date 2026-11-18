@@ -1,0 +1,18 @@
+{{- $image := .Get "image" -}}
+<figure class="mermaid-figure"{{ if not $image }} data-mermaid{{ end }}>
+  {{ if $image }}
+    {{ $light := .Page.Resources.GetMatch (printf "diagrams/%s-light.svg" $image) }}
+    {{ $dark := .Page.Resources.GetMatch (printf "diagrams/%s-dark.svg" $image) }}
+    <div class="mermaid-viewport mermaid-prerendered">
+      <img class="mermaid-light" src="{{ $light.RelPermalink }}" alt="{{ .Get "alt" }}">
+      <img class="mermaid-dark" src="{{ $dark.RelPermalink }}" alt="{{ .Get "alt" }}">
+    </div>
+  {{ else }}
+    <div class="mermaid-viewport" hidden></div>
+    <details class="mermaid-details" open>
+      <summary>Diagram source</summary>
+      <pre><code>{{ trim .Inner "\n\r\t " }}</code></pre>
+    </details>
+  {{ end }}
+  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

@@ -1,0 +1,42 @@
+<section class="sonic-lab" data-sonic-lab aria-label="Interactive example: the generator at Camp B">
+  <p class="sonic-kicker">Try it</p>
+  <h3>Does the generator keep running when you’re too far away to hear it?</h3>
+  <p>Both camps start their generators at the same time. You’re at Camp A. Camp B is too far away to hear.</p>
+  <div class="sonic-camps">
+    <div class="sonic-camp" data-camp="a" data-current>
+      <span><strong>Camp A</strong><small>Generator A</small></span>
+      <span class="sonic-here">You’re here</span>
+    </div>
+    <span class="sonic-distance" aria-hidden="true"></span>
+    <div class="sonic-camp" data-camp="b">
+      <span><strong>Camp B</strong><small>Generator B</small></span>
+      <span class="sonic-here" hidden>You’re here</span>
+    </div>
+  </div>
+  <div class="sonic-actions" hidden>
+    <button type="button" data-move>Go to Camp B</button>
+    <button type="button" data-reset>Reset</button>
+  </div>
+  <div class="sonic-outcomes" aria-live="polite" aria-atomic="true">
+    <div><strong>Forget distant sounds</strong><p class="sonic-result" data-fixed-result>Sound discarded</p><p data-fixed>Generator B is too far away, so the game drops its sound.</p></div>
+    <div><strong>Remember when sounds started</strong><p class="sonic-result" data-virtual-result>Sound kept for later</p><p data-virtual>The game saves when Generator B started. It doesn’t play its audio yet.</p></div>
+  </div>
+  <p class="sonic-note">This example shows what you’d hear. It doesn’t play audio.</p>
+  <noscript><p>At Camp B, the first approach has nothing to play. The second picks up the loop where it would have been if it had played all along.</p></noscript>
+  <details class="sonic-details" hidden>
+    <summary>Show scheduler details</summary>
+    <div class="sonic-controls">
+      <label>Sound sources <select data-count><option>1000</option><option selected>10000</option><option>100000</option></select></label>
+      <label>Mixer slots <select data-budget><option>1</option><option>16</option><option selected>64</option><option>128</option></select></label>
+    </div>
+    <div class="sonic-table">
+      <table>
+        <caption>Work in the selected block</caption>
+        <thead><tr><th scope="col">Scheduler</th><th scope="col">Mixed</th><th scope="col">Kept silent</th><th scope="col">Dropped</th><th scope="col">Examined</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p data-clock></p>
+    <p>Both virtual schedulers choose the same sounds. Eager checks every live source; lazy checks only nearby grid cells. Counts come from a browser model, not audio playback or Rust timings.</p>
+  </details>
+</section>
