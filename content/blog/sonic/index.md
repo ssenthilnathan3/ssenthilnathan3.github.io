@@ -3,6 +3,8 @@ title: "sonic: the cost of sounds nobody hears"
 description: "10,000 sounds, 64 mixer slots, and the deadline for work nobody hears"
 date: 2026-11-18
 category: tech
+hero_image: /images/doom.jpeg
+hero_image_source: google images
 ---
 
 say there are 10,000 sounds on an RPG battlefield and room to mix 64. what happens to the other 9,936?

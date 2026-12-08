@@ -3,6 +3,8 @@ title: "i built a language model out of cellular automata"
 description: "a grid of tiny cells could carry a bit sixteen steps away"
 date: 2026-09-24
 category: tech
+hero_image: /images/automata.jpeg
+hero_image_source: google images
 ---
 
 the first thing my language model wrote that looked like a sentence was:
